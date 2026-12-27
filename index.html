@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Auto Website</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #17151c;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 18px 18px 92px;
+    min-height: 100vh;
+    position: relative;
+    isolation: isolate;
+    overflow-x: hidden;
+}
+
+.site-background {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: .45;
+    pointer-events: none;
+    user-select: none;
+    z-index: -1;
+}
+
+.container {
+    width: 100%;
+    max-width: 520px;
+    background: rgba(12, 12, 14, .88);
+    border: 1px solid #c9a83e;
+    border-radius: 28px 28px 0 0;
+    padding: 32px 25px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 0 15px rgba(218,180,58,.12);
+    backdrop-filter: blur(3px);
+}
+
+.background-audio {
+    display: block;
+    width: 100%;
+    margin: 0 0 24px;
+}
+
+.tag {
+    display: inline-block;
+    background: linear-gradient(90deg,#e6c34b,#cda52e);
+    color: #111;
+    padding: 13px 25px;
+    border-radius: 40px;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: #f5d45c;
+    font-size: 42px;
+    margin-bottom: 16px;
+}
+
+.subtitle {
+    font-size: 20px;
+    line-height: 1.55;
+    margin-bottom: 30px;
+}
+
+.info {
+    background: linear-gradient(110deg,#1d1d1c,#30260d);
+    border: 1px solid #78652b;
+    border-radius: 18px;
+    padding: 17px 10px;
+    margin-bottom: 15px;
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 1.4;
+}
+
+.highlight {
+    color: #ffd65d;
+}
+
+.support {
+    padding: 18px 10px;
+}
+
+.signup {
+    display: inline-block;
+    background: #20cc68;
+    color: white;
+    padding: 14px 23px;
+    border-radius: 11px;
+    margin-top: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.whatsapp {
+    display: block;
+    width: 100%;
+    background: #20d166;
+    color: white;
+    border-radius: 20px;
+    padding: 23px 10px;
+    font-size: 25px;
+    font-weight: bold;
+    margin-top: 25px;
+    text-decoration: none;
+    box-shadow: 0 5px 18px rgba(32,209,102,.25);
+}
+
+.whatsapp:hover {
+    background: #19b958;
+}
+
+.whatsapp-top {
+    margin: 0 auto 24px;
+}
+
+.welcome-marquee {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 2;
+    height: 68px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    border-top: 2px solid #c9a83e;
+    background: #f5d45c;
+    color: #17151c;
+}
+
+.marquee-track {
+    display: flex;
+    width: max-content;
+    flex: 0 0 auto;
+    animation: scroll-welcome 120s linear infinite;
+}
+
+.marquee-copy {
+    flex: 0 0 auto;
+    padding-right: 28px;
+    white-space: nowrap;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+@keyframes scroll-welcome {
+    to { transform: translateX(-50%); }
+}
+
+@media(max-width:400px) {
+    h1 { font-size: 34px; }
+    .subtitle { font-size: 18px; }
+    .info { font-size: 18px; }
+    .welcome-marquee { height: 58px; }
+    .marquee-copy { font-size: 14px; }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    .welcome-marquee { overflow-x: auto; }
+    .marquee-track { animation: none; }
+}
+</style>
+</head>
+
+<body>
+
+<img class="site-background"
+     src="multicric-homepage.png"
+     alt=""
+     aria-hidden="true">
+
+<div class="container">
+
+    <div class="tag">AUTO WEBSITE</div>
+
+    <h1>GET YOUR ID NOW</h1>
+
+    <audio class="background-audio" controls autoplay preload="auto">
+        <source src="background-audio.wav" type="audio/wav">
+        Your browser does not support audio playback.
+    </audio>
+
+    <a class="whatsapp whatsapp-top"
+       href="https://wa.me/447763104588?text=I%20want%20Multicric%20ID"
+       target="_blank">
+       📱 WhatsApp Now
+    </a>
+
+    <p class="subtitle">
+        Fast auto website service with easy deposit
+        support. New users can start quickly through
+        WhatsApp.
+    </p>
+
+    <div class="info">
+        Minimum Deposit:
+        <span class="highlight">₹100 Only</span>
+    </div>
+
+    <div class="info">
+        Deposit Bonus:
+        <span class="highlight">10%</span>
+    </div>
+
+    <div class="info support">
+        Auto Website Support:
+        <br>
+        <a class="signup"
+           href="https://wa.me/447763104588?text=I%20want%20Multicric%20ID"
+           target="_blank">
+           Click on Signup
+        </a>
+    </div>
+
+    <div class="info">
+        Quick Help:
+        <span class="highlight">
+            Deposit &amp; Withdrawal Support
+        </span>
+    </div>
+
+    <a class="whatsapp"
+       href="https://wa.me/447763104588?text=I%20want%20Multicric%20ID"
+       target="_blank">
+       📱 WhatsApp Now
+    </a>
+
+</div>
+
+<div class="welcome-marquee"
+     role="region"
+     aria-label="Welcome messages in seven languages"
+     tabindex="0">
+    <div class="marquee-track">
+        <p class="marquee-copy">
+            Welcome to Multicric, your most trusted platform! Enjoy Cricket, Casino, and Live Casino games. To get your Multicric ID, simply send us a message on WhatsApp. Our team will be happy to assist you!
+            • मल्टीक्रिक में आपका स्वागत है! यह आपका सबसे भरोसेमंद प्लेटफॉर्म है! यहाँ क्रिकेट, कैसीनो और लाइव कैसीनो गेम्स का आनंद लें। अपनी मल्टीक्रिक आईडी पाने के लिए बस हमें WhatsApp पर मैसेज करें। हमारी टीम आपकी मदद करने में खुशी महसूस करेगी!
+            • ಮಲ್ಟಿಕ್ರಿಕ್‌ಗೆ ಸ್ವಾಗತ! ಇದು ನಿಮ್ಮ ಅತ್ಯಂತ ವಿಶ್ವಾಸಾರ್ಹ ವೇದಿಕೆ! ಕ್ರಿಕೆಟ್, ಕ್ಯಾಸಿನೊ ಮತ್ತು ಲೈವ್ ಕ್ಯಾಸಿನೊ ಆಟಗಳನ್ನು ಆನಂದಿಸಿ. ನಿಮ್ಮ ಮಲ್ಟಿಕ್ರಿಕ್ ಐಡಿ ಪಡೆಯಲು WhatsApp ನಲ್ಲಿ ನಮಗೆ ಒಂದು ಸಂದೇಶ ಕಳುಹಿಸಿ. ನಮ್ಮ ತಂಡ ನಿಮಗೆ ಸಹಾಯ ಮಾಡಲು ಸಂತೋಷಪಡುತ್ತದೆ!
+            • மல்டிகிரிக்கிற்கு உங்களை அன்புடன் வரவேற்கிறோம்! இது உங்களின் மிகவும் நம்பகமான தளம்! கிரிக்கெட், கேசினோ மற்றும் லைவ் கேசினோ விளையாட்டுகளை மகிழ்ச்சியுடன் அனுபவியுங்கள். உங்கள் மல்டிகிரிக் ஐடியைப் பெற WhatsApp-ல் எங்களுக்கு ஒரு மெசேஜ் அனுப்புங்கள். எங்கள் குழு உங்களுக்கு உதவ மகிழ்ச்சியுடன் தயாராக உள்ளது!
+            • మల్టిక్రిక్‌కు స్వాగతం! ఇది మీ అత్యంత నమ్మకమైన ప్లాట్‌ఫామ్! క్రికెట్, క్యాసినో మరియు లైవ్ క్యాసినో గేమ్స్‌ను ఆస్వాదించండి. మీ మల్టిక్రిక్ ఐడీ పొందడానికి WhatsAppలో మాకు ఒక మెసేజ్ పంపండి. మా టీమ్ మీకు సహాయం చేయడానికి సంతోషంగా సిద్ధంగా ఉంది!
+            • മൾട്ടിക്രിക്കിലേക്ക് സ്വാഗതം! നിങ്ങളുടെ ഏറ്റവും വിശ്വസനീയമായ പ്ലാറ്റ്‌ഫോമാണിത്! ക്രിക്കറ്റ്, കാസിനോ, ലൈവ് കാസിനോ ഗെയിമുകൾ ആസ്വദിക്കൂ. നിങ്ങളുടെ മൾട്ടിക്രിക് ഐഡി ലഭിക്കാൻ WhatsApp-ൽ ഞങ്ങൾക്ക് ഒരു മെസേജ് അയയ്ക്കൂ. നിങ്ങളെ സഹായിക്കാൻ ഞങ്ങളുടെ ടീം സന്തോഷത്തോടെ തയ്യാറാണ്!
+            • મલ્ટિક્રિકમાં આપનું સ્વાગત છે! આ તમારું સૌથી વિશ્વસનીય પ્લેટફોર્મ છે! ક્રિકેટ, કેસિનો અને લાઇવ કેસિનો ગેમ્સનો આનંદ માણો. તમારી મલ્ટિક્રિક આઈડી મેળવવા માટે બસ અમને WhatsApp પર એક મેસેજ મોકલો. અમારી ટીમ તમને મદદ કરવા માટે ખુશીથી તૈયાર છે!
+        </p>
+        <p class="marquee-copy" aria-hidden="true">
+            Welcome to Multicric, your most trusted platform! Enjoy Cricket, Casino, and Live Casino games. To get your Multicric ID, simply send us a message on WhatsApp. Our team will be happy to assist you!
+            • मल्टीक्रिक में आपका स्वागत है! यह आपका सबसे भरोसेमंद प्लेटफॉर्म है! यहाँ क्रिकेट, कैसीनो और लाइव कैसीनो गेम्स का आनंद लें। अपनी मल्टीक्रिक आईडी पाने के लिए बस हमें WhatsApp पर मैसेज करें। हमारी टीम आपकी मदद करने में खुशी महसूस करेगी!
+            • ಮಲ್ಟಿಕ್ರಿಕ್‌ಗೆ ಸ್ವಾಗತ! ಇದು ನಿಮ್ಮ ಅತ್ಯಂತ ವಿಶ್ವಾಸಾರ್ಹ ವೇದಿಕೆ! ಕ್ರಿಕೆಟ್, ಕ್ಯಾಸಿನೊ ಮತ್ತು ಲೈವ್ ಕ್ಯಾಸಿನೊ ಆಟಗಳನ್ನು ಆನಂದಿಸಿ. ನಿಮ್ಮ ಮಲ್ಟಿಕ್ರಿಕ್ ಐಡಿ ಪಡೆಯಲು WhatsApp ನಲ್ಲಿ ನಮಗೆ ಒಂದು ಸಂದೇಶ ಕಳುಹಿಸಿ. ನಮ್ಮ ತಂಡ ನಿಮಗೆ ಸಹಾಯ ಮಾಡಲು ಸಂತೋಷಪಡುತ್ತದೆ!
+            • மல்டிகிரிக்கிற்கு உங்களை அன்புடன் வரவேற்கிறோம்! இது உங்களின் மிகவும் நம்பகமான தளம்! கிரிக்கெட், கேசினோ மற்றும் லைவ் கேசினோ விளையாட்டுகளை மகிழ்ச்சியுடன் அனுபவியுங்கள். உங்கள் மல்டிகிரிக் ஐடியைப் பெற WhatsApp-ல் எங்களுக்கு ஒரு மெசேஜ் அனுப்புங்கள். எங்கள் குழு உங்களுக்கு உதவ மகிழ்ச்சியுடன் தயாராக உள்ளது!
+            • మల్టిక్రిక్‌కు స్వాగతం! ఇది మీ అత్యంత నమ్మకమైన ప్లాట్‌ఫామ్! క్రికెట్, క్యాసినో మరియు లైవ్ క్యాసినో గేమ్స్‌ను ఆస్వాదించండి. మీ మల్టిక్రిక్ ఐడీ పొందడానికి WhatsAppలో మాకు ఒక మెసేజ్ పంపండి. మా టీమ్ మీకు సహాయం చేయడానికి సంతోషంగా సిద్ధంగా ఉంది!
+            • മൾട്ടിക്രിക്കിലേക്ക് സ്വാഗതം! നിങ്ങളുടെ ഏറ്റവും വിശ്വസനീയമായ പ്ലാറ്റ്‌ഫോമാണിത്! ക്രിക്കറ്റ്, കാസിനോ, ലൈവ് കാസിനോ ഗെയിമുകൾ ആസ്വദിക്കൂ. നിങ്ങളുടെ മൾട്ടിക്രിക് ഐഡി ലഭിക്കാൻ WhatsApp-ൽ ഞങ്ങൾക്ക് ഒരു മെസേജ് അയയ്ക്കൂ. നിങ്ങളെ സഹായിക്കാൻ ഞങ്ങളുടെ ടീം സന്തോഷത്തോടെ തയ്യാറാണ്!
+            • મલ્ટિક્રિકમાં આપનું સ્વાગત છે! આ તમારું સૌથી વિશ્વસનીય પ્લેટફોર્મ છે! ક્રિકેટ, કેસિનો અને લાઇવ કેસિનો ગેમ્સનો આનંદ માણો. તમારી મલ્ટિક્રિક આઈડી મેળવવા માટે બસ અમને WhatsApp પર એક મેસેજ મોકલો. અમારી ટીમ તમને મદદ કરવા માટે ખુશીથી તૈયાર છે!
+        </p>
+    </div>
+</div>
+
+</body>
+</html>
